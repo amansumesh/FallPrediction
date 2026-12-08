@@ -1,0 +1,67 @@
+{
+  "best_epoch": 26,
+  "best_validation_macro_f1": 0.8062369037347467,
+  "test_accuracy": 0.8140442132639792,
+  "baseline_val_metrics": {
+    "window_acc": 0.8482824427480916,
+    "window_macro_f1": 0.752955880107279,
+    "window_roc_auc": 0.9113659985152189,
+    "trial_acc": 0.8484848484848485,
+    "trial_macro_f1": 0.8449248120300752,
+    "trial_roc_auc": 0.9314814814814815
+  },
+  "baseline_test_metrics": {
+    "window_acc": 0.8413524057217165,
+    "window_macro_f1": 0.7517497228227362,
+    "window_roc_auc": 0.8868470047836485,
+    "trial_acc": 0.8686868686868687,
+    "trial_macro_f1": 0.8673332646118956,
+    "trial_roc_auc": 0.9333333333333333
+  },
+  "cnn_val_metrics": {
+    "window_acc": 0.9141221374045801,
+    "window_macro_f1": 0.8062369037347467,
+    "window_roc_auc": 0.8817965850037119,
+    "trial_acc": 0.803030303030303,
+    "trial_macro_f1": 0.7890336857634621,
+    "trial_roc_auc": 0.9212962962962963
+  },
+  "cnn_test_metrics": {
+    "window_acc": 0.8140442132639792,
+    "window_macro_f1": 0.6797298438651316,
+    "window_roc_auc": 0.8352189334637965,
+    "trial_acc": 0.7474747474747475,
+    "trial_macro_f1": 0.7367301350920115,
+    "trial_roc_auc": 0.8654320987654321
+  },
+  "normalization": "subject-wise z-score",
+  "sampling": "trial-aware class-balanced weights",
+  "test_subjects": [
+    15,
+    16,
+    17
+  ],
+  "train_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "validation_subjects": [
+    13,
+    14
+  ],
+  "window_size": 64,
+  "stride": 32,
+  "feature_count": 30,
+  "label_definition": "Activity 1-5 = Fall activity; Activity 6-11 = ADL",
+  "task_scope": "window-level activity classification; not validated pre-impact prediction"
+}
